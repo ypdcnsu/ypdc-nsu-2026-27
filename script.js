@@ -39,7 +39,7 @@ const MEMBERS = [
     socials:{ facebook:"", instagram:"", x:"", youtube:"" } }
 ];
 const TEAMS = [
-  { short:"SBMD (BANO SHAHEEN)", name:"Semester Based Membership Drive (BANO SHAHEEN)", lead:"Syed M. Taqi Sanwal Bukhari", about:"The Bano Shaheen Team promotes women’s empowerment, leadership, and active participation in community development. It encourages young women to build confidence, develop skills, and create positive change.", join:"" },
+  { short:"SBMD (BANO SHAHEEN)", name:"Semester Based Membership Drive (BANO SHAHEEN)", lead:"Syed M. Taqi Sanwal Bukhari", about:"The Bano Shaheen Team promotes youth-led social action and civic responsibility in Pakistan—aiming to turn students and young people into active problem-solvers across five core national challenges and a broader 20+ social agenda.", join:"" },
   { short:"MCT",    name:"Media & Creative Team",               lead:"Allah Yar", about:"The Media & Creative Team brings ideas to life through innovative designs, creative content, and visual storytelling. It helps present YPDC’s vision and activities in an engaging way.", join:"" },
   { short:"COT",    name:"Community Outreach Team",             lead:"Muhammad Jhanzeb Ali", about:"Builds connections, engages with communities, and promotes YPDC initiatives. It focuses on communication, networking, and encouraging youth participation.", join:"" },
   { short:"ELT",    name:"Event & Logistic Team",               lead:"Maaz Ahmed", about:"The Event Management and Logistics Team handles event planning, coordination, and logistical arrangements. It ensures that resources, venues, schedules, and essential requirements are managed efficiently for successful events.", join:"" },
